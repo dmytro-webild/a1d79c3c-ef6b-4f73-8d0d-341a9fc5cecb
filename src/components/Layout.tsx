@@ -61,7 +61,7 @@ export default function Layout() {
             socials={[
               {
                 label: "Instagram",
-                href: "#"
+                href: "https://www.instagram.com/pearlmaciel2"
               }
             ]}
             buttonText="Call Studio Now"

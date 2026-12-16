@@ -60,7 +60,12 @@ const FooterTabPanel = ({
           <ul className="flex flex-col items-center gap-1">
             {validLinks.map((link, index) => (
               <li key={index}>
-                <a href={link.href ?? "#"} className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%] transition-opacity duration-[var(--dur-fast)] hover:opacity-60">
+                <a
+                  href={link.href ?? "#"}
+                  target={link.href?.startsWith("http") ? "_blank" : undefined}
+                  rel={link.href?.startsWith("http") ? "noopener noreferrer" : undefined}
+                  className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%] transition-opacity duration-[var(--dur-fast)] hover:opacity-60"
+                >
                   {link.label}
                 </a>
               </li>
