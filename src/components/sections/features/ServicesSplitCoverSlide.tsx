@@ -21,7 +21,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2 Hours",
     description: "Clean customized lash styling combining classic and volume extensions for effortless textured fullness.",
     features: ["Custom mapping consultation", "Balanced classic & volume fans", "Premium lightweight fibers", "Nourishing lash seal"],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png?_wi=1",
     imageAlt: "Hybrid lash set styling",
   },
   {
@@ -35,7 +35,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2.5 Hours",
     description: "Handmade volume fans engineered for soft texture, rich volume, and extended 4-week lash retention.",
     features: ["Handmade volume fans", "Lightweight soft texture", "Tailored lengths & curls", "Extended retention formula"],
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png?_wi=1",
     imageAlt: "Volume Set lash styling",
   },
   {
