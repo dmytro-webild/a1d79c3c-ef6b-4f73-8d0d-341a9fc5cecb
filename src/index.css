@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Mona+Sans:wght@400;500;600;700&family=Mona+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -38,8 +37,8 @@
   --input: #2a2a2d;
   --ring: var(--primary-cta);
 
-  --font-heading: "Cormorant Garamond", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-accent: "Instrument Serif", Georgia, "Times New Roman", serif;
   --heading-weight: 800;
@@ -125,14 +124,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 300;
     letter-spacing: 0;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Cormorant Garamond", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     font-stretch: 78%;
     letter-spacing: var(--heading-tracking);
