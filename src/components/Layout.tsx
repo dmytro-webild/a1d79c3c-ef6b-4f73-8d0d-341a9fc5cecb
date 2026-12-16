@@ -23,7 +23,7 @@ export default function Layout() {
             }}
             contact={[
               {
-                label: "hello@pearlsbeautystudio.com",
+                label: "Perlamaciel0416@gmail.com",
                 href: "mailto:hello@pearlsbeautystudio.com"
               },
               {
