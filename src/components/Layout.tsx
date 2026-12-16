@@ -15,10 +15,6 @@ export default function Layout() {
               {
                 name: "Services & Courses",
                 href: "#services"
-              },
-              {
-                name: "Pricing & Tiers",
-                href: "#pricing-silver-tiers"
               }
             ]}
             primaryButton={{
@@ -36,7 +32,7 @@ export default function Layout() {
               },
               {
                 label: "450 Sutter St, Suite 800, San Francisco, CA",
-                href: "#pricing-silver-tiers"
+                href: "#services"
               }
             ]}
           />
@@ -59,10 +55,6 @@ export default function Layout() {
               {
                 label: "Services & Courses",
                 href: "#services"
-              },
-              {
-                label: "Pricing & Packages",
-                href: "#pricing-silver-tiers"
               }
             ]}
             socialsTitle="Socials"
