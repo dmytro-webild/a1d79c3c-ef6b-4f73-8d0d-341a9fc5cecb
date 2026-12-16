@@ -25,10 +25,6 @@ export default function Layout() {
                 href: "#pricing-silver-tiers"
               },
               {
-                name: "Client Stories",
-                href: "#testimonial"
-              },
-              {
                 name: "FAQ",
                 href: "#faq-two-voice-accordion"
               }

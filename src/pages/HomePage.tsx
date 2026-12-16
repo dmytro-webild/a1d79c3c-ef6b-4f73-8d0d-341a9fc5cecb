@@ -2,7 +2,6 @@ import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCar
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
 import ServicesSplitCoverSlide from "@/components/sections/features/ServicesSplitCoverSlide";
 import PricingSilverTiers from "@/components/sections/pricing/PricingSilverTiers";
-import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
 import FaqTwoVoiceAccordion from "@/components/sections/faq/FaqTwoVoiceAccordion";
 import ContactFormPortrait from "@/components/sections/contact/ContactFormPortrait";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
@@ -128,58 +127,6 @@ export default function HomePage() {
                 text: "Checkout Course",
                 href: "#services",
               },
-            },
-          ]}
-        />
-      </div>
-
-      <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
-        <TestimonialFanStack
-          monogram="Pearls Beauty Studio"
-          heavyTitle="Client & Alumni"
-          serifTitle="Love & Reviews"
-          items={[
-            {
-              quote: "The Signature Volume lashes were completely weightless and gorgeous. Adding to the cart and locking in my appointment was seamless!",
-              name: "Kevin Carter",
-              role: "Volume Lash Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-women-blanket_23-2147769891.jpg",
-              imageAlt: "Beautiful women under blanket",
-            },
-            {
-              quote: "I enrolled in the 2-Day Lash Certification Course and gained practical confidence. The kit included everything I needed to start!",
-              name: "Imogen Sullivan",
-              role: "Academy Graduate",
-              imageSrc: "https://img.b2bpic.net/free-photo/cheerful-student-showing-thumbs-up_1169-118.jpg",
-              imageAlt: "Cheerful student showing thumbs up",
-            },
-            {
-              quote: "My Megavolume set looks incredible even after 3 weeks. The attention to natural lash health sets Pearls Studio apart.",
-              name: "Connor Barnes",
-              role: "Megavolume Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/artist-applying-eye-shadow-model_23-2148398666.jpg",
-              imageAlt: "Artist applying eye shadow on model",
-            },
-            {
-              quote: "Safe, gentle lash removal with zero natural lash damage. Restored my lashes to full strength.",
-              name: "Olivia Walsh",
-              role: "Lash Removal Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-eyebrow-beautiful-girl_23-2148272533.jpg",
-              imageAlt: "Close-up eyebrow of beautiful girl",
-            },
-            {
-              quote: "The No Hybrid set looks super clean and natural. I get compliments daily on how flawless they look!",
-              name: "Callum Murphy",
-              role: "Lash Styling Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-using-eye-patches-high-angle_23-2149627106.jpg",
-              imageAlt: "Woman using eye patches high angle",
-            },
-            {
-              quote: "The Advanced Volume Masterclass gave me rapid fanning techniques that cut my set time by 30 minutes.",
-              name: "Hannah Okafor",
-              role: "Masterclass Alumni",
-              imageSrc: "https://img.b2bpic.net/free-photo/professional-artist-applying-eye-shadow_23-2148328766.jpg",
-              imageAlt: "Professional artist applying eye shadow",
             },
           ]}
         />
