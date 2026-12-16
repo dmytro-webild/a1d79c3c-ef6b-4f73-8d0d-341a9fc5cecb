@@ -70,7 +70,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     serif: "2-Day Intensive",
     category: "course",
     badge: "Academy Program",
-    price: "$499",
+    price: "$1,200.00",
     priceValue: 499,
     duration: "2-Day Course",
     description: "Comprehensive hands-on course taught by Imogen Sullivan. Master isolation, fan building, sanitation, and business setup. Full starter kit included.",
