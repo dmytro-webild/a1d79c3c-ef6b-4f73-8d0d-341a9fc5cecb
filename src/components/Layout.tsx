@@ -13,16 +13,16 @@ export default function Layout() {
             brand="Pearls Beauty Studio"
             navItems={[
               {
-                name: "About",
-                href: "#about"
-              },
-              {
                 name: "Services & Courses",
                 href: "#services"
               },
               {
                 name: "Pricing & Tiers",
                 href: "#pricing-silver-tiers"
+              },
+              {
+                name: "About",
+                href: "#about"
               },
               {
                 name: "FAQ",
@@ -65,16 +65,16 @@ export default function Layout() {
                 href: "#hero"
               },
               {
-                label: "About Studio",
-                href: "#about"
-              },
-              {
                 label: "Services & Courses",
                 href: "#services"
               },
               {
                 label: "Pricing & Packages",
                 href: "#pricing-silver-tiers"
+              },
+              {
+                label: "About Studio",
+                href: "#about"
               }
             ]}
             socialsTitle="Socials"

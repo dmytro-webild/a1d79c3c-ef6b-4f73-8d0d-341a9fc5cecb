@@ -38,15 +38,6 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
-        <AboutTwoVoiceStatement
-          monogram="PB"
-          label="Our Philosophy"
-          text="At Pearls Beauty Studio, we believe beauty lies in the finer details. Effortless lashes, timeless elegance, and a touch of luxury."
-          serifWords={["details", "elegance", "luxury"]}
-        />
-      </div>
-
       <div id="services" data-webild-section="ServicesSplitCoverSlide" data-webild-section-id="ServicesSplitCoverSlide-1" data-section="services" data-scene>
         <ServicesSplitCoverSlide
           heavyTitle="SERVICES &"
@@ -137,6 +128,15 @@ export default function HomePage() {
               },
             },
           ]}
+        />
+      </div>
+
+      <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
+        <AboutTwoVoiceStatement
+          monogram="PB"
+          label="Our Philosophy"
+          text="At Pearls Beauty Studio, we believe beauty lies in the finer details. Effortless lashes, timeless elegance, and a touch of luxury."
+          serifWords={["details", "elegance", "luxury"]}
         />
       </div>
 
