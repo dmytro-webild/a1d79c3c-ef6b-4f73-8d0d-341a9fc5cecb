@@ -18,7 +18,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     category: "service",
     price: "$130",
     priceValue: 130,
-    duration: "1 Hours",
+    duration: "1 Hour",
     description: "Clean customized lash styling combining classic and volume extensions for effortless textured fullness.",
     features: ["Custom mapping consultation", "Balanced classic & volume fans", "Premium lightweight fibers", "Nourishing lash seal"],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png?_wi=1",
