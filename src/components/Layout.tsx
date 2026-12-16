@@ -27,7 +27,7 @@ export default function Layout() {
                 href: "mailto:hello@pearlsbeautystudio.com"
               },
               {
-                label: "+1 (415) 892-3410",
+                label: "703-801-1658",
                 href: "tel:+14158923410"
               },
               {
