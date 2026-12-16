@@ -58,7 +58,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     category: "service",
     price: "$30",
     priceValue: 30,
-    duration: "45 Mins",
+    duration: "30 Mins",
     description: "Gentle adhesive dissolver process protecting natural lashes, followed by a nourishing restorative lash conditioning treatment.",
     features: ["Safe dissolver formula", "Zero natural lash damage", "Deep lash cleansing", "Restorative lash treatment"],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797459463168-oyzl2vfs.png",
