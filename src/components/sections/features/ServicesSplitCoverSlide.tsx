@@ -12,17 +12,17 @@ export type ServiceCourseCard = SpatialCardItem;
 
 const ALL_ITEMS: ServiceCourseCard[] = [
   {
-    id: "no-hybrid-set",
-    title: "No Hybrid Set",
-    serif: "Clean & Precise",
+    id: "hybrid-set",
+    title: "Hybrid Set",
+    serif: "Textured & Natural",
     category: "service",
     price: "$130",
     priceValue: 130,
     duration: "2 Hours",
-    description: "Clean customized lash styling with zero hybrid gaps. Individual lash isolation for refined, natural weightless volume.",
-    features: ["Custom mapping consultation", "Zero hybrid gaps", "Premium lightweight fibers", "Nourishing lash seal"],
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-going-through-microblading-treatment_23-2149238675.jpg?_wi=2",
-    imageAlt: "Beautiful young woman going through a microblading treatment",
+    description: "Clean customized lash styling combining classic and volume extensions for effortless textured fullness.",
+    features: ["Custom mapping consultation", "Balanced classic & volume fans", "Premium lightweight fibers", "Nourishing lash seal"],
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png",
+    imageAlt: "Hybrid lash set styling",
   },
   {
     id: "volume-set",
