@@ -45,7 +45,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     category: "service",
     price: "$95",
     priceValue: 140,
-    duration: "2.5 Hours",
+    duration: "1.5 Hours",
     description: "Ultra-fine micro fibers crafting maximum lash density and ultimate drama without damaging natural lashes.",
     features: ["Ultra-fine light lash fans", "Maximum lash density", "Customized style design", "Retention protective seal"],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797451874358-mz408p7c.png?_wi=1",
