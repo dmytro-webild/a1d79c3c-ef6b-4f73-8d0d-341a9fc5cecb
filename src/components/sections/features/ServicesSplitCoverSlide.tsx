@@ -26,7 +26,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
   },
   {
     id: "volume-set",
-    title: "Signature Volume Set",
+    title: "Volume Set",
     serif: "Full & Glamorous",
     category: "service",
     badge: "Most Chosen",
@@ -35,8 +35,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2.5 Hours",
     description: "Handmade volume fans engineered for soft texture, rich volume, and extended 4-week lash retention.",
     features: ["Handmade volume fans", "Lightweight soft texture", "Tailored lengths & curls", "Extended retention formula"],
-    imageSrc: "https://img.b2bpic.net/free-photo/portrait-beautiful-sexy-stylish-caucasian-young-woman-model-with-pink-natural-lips_158538-7949.jpg",
-    imageAlt: "portrait of beautiful sexy stylish Caucasian young woman model with pink natural lips",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png",
+    imageAlt: "Volume Set lash styling",
   },
   {
     id: "megavolume-set",

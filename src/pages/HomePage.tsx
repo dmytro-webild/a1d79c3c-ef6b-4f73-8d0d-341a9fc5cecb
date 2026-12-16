@@ -78,7 +78,7 @@ export default function HomePage() {
               },
             },
             {
-              name: "Signature Volume Set",
+              name: "Volume Set",
               price: "$135",
               period: "per full set · 2.5 Hours",
               description: "Full, glamorous volume fans crafted for soft texture and long retention.",
