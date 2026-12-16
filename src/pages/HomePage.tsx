@@ -66,6 +66,8 @@ export default function HomePage() {
               price: "$130",
               period: "per full set · 2 Hours",
               description: "Clean customized lash styling combining classic and volume extensions for effortless textured fullness.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png",
+              imageAlt: "Hybrid lash set styling",
               features: [
                 "Custom eye mapping consultation",
                 "Seamless hybrid fan blending",
@@ -82,6 +84,8 @@ export default function HomePage() {
               price: "$135",
               period: "per full set · 2.5 Hours",
               description: "Full, glamorous volume fans crafted for soft texture and long retention.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png",
+              imageAlt: "Volume Set lash styling",
               features: [
                 "Handmade soft volume fans",
                 "Tailored lengths and curls",
@@ -100,6 +104,8 @@ export default function HomePage() {
               price: "$140",
               period: "per full set · 2.5 Hours",
               description: "Maximum density lash set engineered for ultimate volume and dark lash line drama.",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-wearing-eye-patches_23-2149628051.jpg",
+              imageAlt: "Side view woman wearing eye patches",
               features: [
                 "Ultra-fine lightweight micro-fans",
                 "Maximum density dark lash line",
@@ -116,6 +122,8 @@ export default function HomePage() {
               price: "$499",
               period: "2-Day Intensive Academy Program",
               description: "Comprehensive certification course with instructor Imogen Sullivan. Starter kit included.",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-friends-using-mascara_23-2148655948.jpg",
+              imageAlt: "Front view of female friends using mascara",
               features: [
                 "Professional starter kit included",
                 "Live model practical training",
