@@ -5,6 +5,7 @@ import { useKitMotion } from "@/components/kit/kitMotion";
 import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 import CharacterStaggerButton from "@/components/library/osmo/buttons/CharacterStaggerButton";
+import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -17,6 +18,8 @@ type Tier = {
   featured?: boolean;
   badge?: string;
   cta?: { text: string; href: string };
+  imageSrc?: string;
+  imageAlt?: string;
 };
 
 type PricingSilverTiersProps = {
@@ -30,7 +33,7 @@ type PricingSilverTiersProps = {
 
 const defaultItems: Tier[] = [
   { name: "Essential", price: "$1,200", period: "per month", description: "A simple start.", features: ["First feature", "Second feature", "Third feature", "Fourth feature"], cta: { text: "Choose plan", href: "#contact" } },
-  { name: "Signature", price: "$2,400", period: "per month", description: "Our most chosen plan.", features: ["First feature", "Second feature", "Third feature", "Fourth feature"], featured: true, cta: { text: "Choose plan", href: "#contact" } },
+  { name: "Volume Set", price: "$135", period: "per full set · 2.5 Hours", description: "Full, glamorous volume fans crafted for soft texture and long retention.", imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png", imageAlt: "Volume Set lash styling", features: ["Handmade soft volume fans", "Tailored lengths and curls", "Rich texture and volume", "Extended retention formula"], featured: true, cta: { text: "Choose plan", href: "#contact" } },
   { name: "Private", price: "$4,800", period: "per month", description: "Everything, handled.", features: ["First feature", "Second feature", "Third feature", "Fourth feature"], cta: { text: "Choose plan", href: "#contact" } },
 ];
 
@@ -76,6 +79,17 @@ const PricingSilverTiers = ({ heavyTitle = "Choose", serifTitle = "Your plan", d
                 <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-70">{tier.name}</p>
                 {tier.badge && <p className="font-serif text-[length:var(--text-body)] italic leading-none opacity-80">{tier.badge}</p>}
               </div>
+              {tier.imageSrc && (
+                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[var(--radius-image)] border border-current/10">
+                  <Media
+                    src={tier.imageSrc}
+                    alt={tier.imageAlt ?? tier.name}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+              )}
               <div className="flex flex-col gap-2">
                 <JetexTitle as="p" heavy={tier.price} delay={0.15 + index * 0.1} className="whitespace-nowrap text-[length:clamp(2.5rem,1.8rem+2.6vw,4.25rem)] font-extrabold uppercase tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-stretch:78%]" />
                 {tier.period && <p className="text-[length:var(--text-small)] opacity-60">{tier.period}</p>}
