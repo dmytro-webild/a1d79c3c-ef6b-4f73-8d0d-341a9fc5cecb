@@ -66,7 +66,7 @@ export default function HomePage() {
               price: "$130",
               period: "per full set · 2 Hours",
               description: "Clean customized lash styling combining classic and volume extensions for effortless textured fullness.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797448733587-2aus0khb.png?_wi=2",
               imageAlt: "Hybrid lash set styling",
               features: [
                 "Custom eye mapping consultation",
@@ -84,7 +84,7 @@ export default function HomePage() {
               price: "$135",
               period: "per full set · 2.5 Hours",
               description: "Full, glamorous volume fans crafted for soft texture and long retention.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png?_wi=3",
               imageAlt: "Volume Set lash styling",
               features: [
                 "Handmade soft volume fans",
