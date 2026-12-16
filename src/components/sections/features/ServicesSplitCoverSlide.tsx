@@ -78,19 +78,6 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797461975668-5zthtuvi.png",
     imageAlt: "Lash certification course hands-on training session",
   },
-  {
-    id: "volume-masterclass",
-    title: "Advanced Volume Masterclass",
-    serif: "1-Day Masterclass",
-    category: "course",
-    price: "$350",
-    priceValue: 350,
-    duration: "1-Day Intensive",
-    description: "Master rapid fan creation, retention secrets, layer mapping, and client retention strategies to elevate your lash career.",
-    features: ["Speed fanning techniques", "Custom layering secrets", "Retention optimization", "Ongoing alumni mentoring"],
-    imageSrc: "https://img.b2bpic.net/free-photo/side-view-hands-holding-eyelashes_23-2149628062.jpg",
-    imageAlt: "Side view hands holding eyelashes",
-  },
 ];
 
 type ServicesSplitCoverSlideProps = {
