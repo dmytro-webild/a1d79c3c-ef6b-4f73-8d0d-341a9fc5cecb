@@ -68,7 +68,7 @@ export default function Layout() {
                 href: "#"
               },
               {
-                label: "YouTube",
+                label: "",
                 href: "#"
               },
               {
