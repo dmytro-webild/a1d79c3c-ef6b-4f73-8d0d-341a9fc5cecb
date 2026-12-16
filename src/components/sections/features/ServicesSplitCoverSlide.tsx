@@ -61,8 +61,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "45 Mins",
     description: "Gentle adhesive dissolver process protecting natural lashes, followed by a nourishing restorative lash conditioning treatment.",
     features: ["Safe dissolver formula", "Zero natural lash damage", "Deep lash cleansing", "Restorative lash treatment"],
-    imageSrc: "https://img.b2bpic.net/free-photo/woman-with-beauty-eye-patches_23-2148752539.jpg",
-    imageAlt: "Woman with beauty under-eye patches",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797459463168-oyzl2vfs.png",
+    imageAlt: "Lash extension procedure steps",
   },
   {
     id: "lash-certification-course",
