@@ -113,7 +113,7 @@ export default function HomePage() {
               price: "$499",
               period: "2-Day Intensive Academy Program",
               description: "Comprehensive certification course with instructor Imogen Sullivan. Starter kit included.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-friends-using-mascara_23-2148655948.jpg",
+              imageSrc: "https://images.pexels.com/photos/35013077/pexels-photo-35013077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=35013077",
               imageAlt: "Front view of female friends using mascara",
               features: [
                 "Professional starter kit included",
