@@ -62,7 +62,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2.5 Hours",
     description: "Ultra-fine micro fibers crafting maximum lash density and ultimate drama without damaging natural lashes.",
     features: ["Ultra-fine light lash fans", "Maximum lash density", "Customized style design", "Retention protective seal"],
-    imageSrc: "https://img.b2bpic.net/free-photo/woman-wearing-eye-patches-high-angle_23-2149627122.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/bride-with-flower-crown_1157-813.jpg",
     imageAlt: "Megavolume eyelash extension treatment",
   },
   {
