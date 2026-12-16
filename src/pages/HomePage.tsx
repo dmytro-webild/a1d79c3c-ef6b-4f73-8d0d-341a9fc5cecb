@@ -1,9 +1,6 @@
 import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCard";
-import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
 import ServicesSplitCoverSlide from "@/components/sections/features/ServicesSplitCoverSlide";
 import PricingSilverTiers from "@/components/sections/pricing/PricingSilverTiers";
-import FaqTwoVoiceAccordion from "@/components/sections/faq/FaqTwoVoiceAccordion";
-import ContactFormPortrait from "@/components/sections/contact/ContactFormPortrait";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
 import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
 
@@ -128,85 +125,6 @@ export default function HomePage() {
               },
             },
           ]}
-        />
-      </div>
-
-      <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
-        <AboutTwoVoiceStatement
-          monogram="PB"
-          label="Our Philosophy"
-          text="At Pearls Beauty Studio, we believe beauty lies in the finer details. Effortless lashes, timeless elegance, and a touch of luxury."
-          serifWords={["details", "elegance", "luxury"]}
-        />
-      </div>
-
-      <div id="faq-two-voice-accordion" data-webild-section="FaqTwoVoiceAccordion" data-webild-section-id="FaqTwoVoiceAccordion-1" data-section="faq-two-voice-accordion">
-        <FaqTwoVoiceAccordion
-          titleHeavy="Studio & Academy"
-          titleSerif="Answers"
-          description="Find clear answers regarding our lash extension sets, booking cart, course enrollment, and lash care."
-          linkText="Call Studio Direct"
-          items={[
-            {
-              title: "How do I add services or courses to my cart and check out?",
-              description: "Simply browse our scrollable card menu in the Services section and click 'Add to Cart' or 'Book / Checkout'. Your cart will keep track of all selected lash sets and training courses, allowing you to proceed directly to checkout.",
-            },
-            {
-              title: "How long do your lash extension sets last?",
-              description: "With our proper aftercare routine and premium retention sealant, our lash sets maintain full volume for 3 to 4 weeks before requiring a fill.",
-            },
-            {
-              title: "What is included in the Lash Certification Course?",
-              description: "The 2-day course includes a professional lash kit, live model hands-on practical training, sanitation certification, and ongoing mentorship.",
-            },
-            {
-              title: "Can I book a Gentle Lash Removal before getting a new set?",
-              description: "Yes! You can add Gentle Lash Removal ($30) along with your desired lash set to your booking cart to reserve both during the same session.",
-            },
-          ]}
-        />
-      </div>
-
-      <div id="contact-form-portrait" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact-form-portrait">
-        <ContactFormPortrait
-          heavyTitle="Reserve Your"
-          serifTitle="Session or Course"
-          fields={[
-            {
-              name: "name",
-              label: "Full Name",
-              type: "text",
-              required: true,
-            },
-            {
-              name: "email",
-              label: "Email Address",
-              type: "email",
-              required: true,
-            },
-            {
-              name: "phone",
-              label: "Phone Number",
-              type: "tel",
-              required: false,
-            },
-            {
-              name: "interest",
-              label: "Selected Services / Courses",
-              type: "text",
-              required: false,
-            },
-            {
-              name: "message",
-              label: "Special Requests or Date Preferences",
-              type: "textarea",
-              required: true,
-            },
-          ]}
-          submitText="Send Booking Request"
-          successText="Thank you. Your selection has been received! We will contact you shortly to confirm your booking."
-          sendingText="Processing booking request..."
-          errorText="Unable to send request online. Please call our studio directly."
         />
       </div>
     </>
