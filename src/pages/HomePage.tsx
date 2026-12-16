@@ -43,8 +43,8 @@ export default function HomePage() {
         <AboutTwoVoiceStatement
           monogram="PB"
           label="Our Philosophy"
-          text="AT PEARLS BEAUTY STUDIO, WE BLEND METICULOUS ISOLATION TECHNIQUES WITH BESPOKE STYLING TO DELIVER WEIGHTLESS LASH SETS AND EMPOWER ASPIRING LASH ARTISTS THROUGH ELITE TRAINING."
-          serifWords={["METICULOUS", "BESPOKE", "WEIGHTLESS"]}
+          text="At Pearls Beauty Studio, we believe beauty lies in the finer details. Effortless lashes, timeless elegance, and a touch of luxury"
+          serifWords={["details", "elegance", "luxury"]}
         />
       </div>
 
