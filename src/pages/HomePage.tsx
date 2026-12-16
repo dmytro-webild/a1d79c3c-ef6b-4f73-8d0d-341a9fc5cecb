@@ -110,7 +110,7 @@ export default function HomePage() {
             },
             {
               name: "Lash Certification Course",
-              price: "$499",
+              price: "$1,200.00",
               period: "2-Day Intensive Academy Program",
               description: "Comprehensive certification course with instructor Imogen Sullivan. Starter kit included.",
               imageSrc: "https://images.pexels.com/photos/35013077/pexels-photo-35013077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=35013077",
