@@ -43,7 +43,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     title: "Megavolume Set",
     serif: "Maximum Density",
     category: "service",
-    price: "$140",
+    price: "$95",
     priceValue: 140,
     duration: "2.5 Hours",
     description: "Ultra-fine micro fibers crafting maximum lash density and ultimate drama without damaging natural lashes.",
