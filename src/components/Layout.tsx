@@ -19,14 +19,6 @@ export default function Layout() {
               {
                 name: "Pricing & Tiers",
                 href: "#pricing-silver-tiers"
-              },
-              {
-                name: "About",
-                href: "#about"
-              },
-              {
-                name: "FAQ",
-                href: "#faq-two-voice-accordion"
               }
             ]}
             primaryButton={{
@@ -44,7 +36,7 @@ export default function Layout() {
               },
               {
                 label: "450 Sutter St, Suite 800, San Francisco, CA",
-                href: "#contact-form-portrait"
+                href: "#pricing-silver-tiers"
               }
             ]}
           />
@@ -71,10 +63,6 @@ export default function Layout() {
               {
                 label: "Pricing & Packages",
                 href: "#pricing-silver-tiers"
-              },
-              {
-                label: "About Studio",
-                href: "#about"
               }
             ]}
             socialsTitle="Socials"
