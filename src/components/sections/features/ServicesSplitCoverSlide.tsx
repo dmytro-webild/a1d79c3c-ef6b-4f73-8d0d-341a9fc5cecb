@@ -26,11 +26,11 @@ const ALL_ITEMS: ServiceCourseCard[] = [
   },
   {
     id: "volume-set",
-    title: "Volume Set",
+    title: "Volume refill",
     serif: "Full & Glamorous",
     category: "service",
     badge: "Most Chosen",
-    price: "$135",
+    price: "$90",
     priceValue: 135,
     duration: "2.5 Hours",
     description: "Handmade volume fans engineered for soft texture, rich volume, and extended 4-week lash retention.",
