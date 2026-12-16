@@ -104,8 +104,8 @@ export default function HomePage() {
               price: "$140",
               period: "per full set · 2.5 Hours",
               description: "Maximum density lash set engineered for ultimate volume and dark lash line drama.",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-wearing-eye-patches_23-2149628051.jpg",
-              imageAlt: "Side view woman wearing eye patches",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797451874358-mz408p7c.png",
+              imageAlt: "Megavolume Set lash styling",
               features: [
                 "Ultra-fine lightweight micro-fans",
                 "Maximum density dark lash line",

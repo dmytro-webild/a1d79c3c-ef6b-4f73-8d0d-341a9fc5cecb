@@ -48,8 +48,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2.5 Hours",
     description: "Ultra-fine micro fibers crafting maximum lash density and ultimate drama without damaging natural lashes.",
     features: ["Ultra-fine light lash fans", "Maximum lash density", "Customized style design", "Retention protective seal"],
-    imageSrc: "https://img.b2bpic.net/free-photo/woman-before-after-eyelashes-extensions_23-2150039807.jpg",
-    imageAlt: "Woman before and after eyelashes extensions",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797451874358-mz408p7c.png",
+    imageAlt: "Megavolume Set lash styling",
   },
   {
     id: "lash-removal",
