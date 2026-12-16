@@ -21,7 +21,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2 Hours",
     description: "Clean customized lash styling with zero hybrid gaps. Individual lash isolation for refined, natural weightless volume.",
     features: ["Custom mapping consultation", "Zero hybrid gaps", "Premium lightweight fibers", "Nourishing lash seal"],
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-going-through-microblading-treatment_23-2149238675.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-going-through-microblading-treatment_23-2149238675.jpg?_wi=2",
     imageAlt: "Beautiful young woman going through a microblading treatment",
   },
   {
