@@ -20,8 +20,8 @@ export default function HomePage() {
           title="Pearls Beauty Studio"
           serifTitle="Exquisite Lashes & Masterclasses"
           primaryButton={{
-            text: "Book Session",
-            href: "#services",
+            text: "Book Instantly",
+            href: "https://booking.pearlsbeautystudio.com",
           }}
           secondaryButton={{
             text: "Explore Menu & Courses",

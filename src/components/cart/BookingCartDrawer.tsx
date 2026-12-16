@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { ShoppingBag, X, Plus, Minus, Trash2, CheckCircle2, PhoneCall } from "lucide-react";
+import { ShoppingBag, X, Plus, Minus, Trash2, CheckCircle2, PhoneCall, Calendar } from "lucide-react";
 import { useCart } from "./BookingCartContext";
 import Media from "@/components/kit/Media";
 
@@ -96,18 +96,27 @@ export function BookingCartDrawer() {
                     </p>
                     <div className="pt-4 flex flex-col w-full gap-3">
                       <a
-                        href="tel:+14158923410"
-                        className="btn-primary w-full text-center"
+                        href="https://booking.pearlsbeautystudio.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-primary w-full text-center flex items-center justify-center gap-2"
+                      >
+                        <Calendar className="h-4 w-4" />
+                        Book Instantly Online
+                      </a>
+                      <a
+                        href="tel:+17038011658"
+                        className="btn-secondary w-full text-center flex items-center justify-center gap-2"
                       >
                         <PhoneCall className="h-4 w-4" />
-                        Call Studio Now (+1 703-801-1658)
+                        Call Studio (703-801-1658)
                       </a>
                       <button
                         type="button"
                         onClick={handleFinishBooking}
-                        className="btn-secondary w-full text-center"
+                        className="text-[length:var(--text-small)] text-muted-foreground hover:text-foreground underline pt-2"
                       >
-                        Complete Contact Request
+                        Close & Reset Cart
                       </button>
                     </div>
                   </div>

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { HeartHandshake, GraduationCap } from "lucide-react";
+import { HeartHandshake, GraduationCap, Calendar } from "lucide-react";
 import JetexTitle from "@/components/kit/JetexTitle";
 import { useCart } from "@/components/cart/BookingCartContext";
 import SpatialCardSlider, { type SpatialCardItem } from "@/components/showcase/SpatialCardSlider";
@@ -146,8 +146,17 @@ export default function ServicesSplitCoverSlide({
             )}
           </div>
 
-          {/* Category Filter Pills */}
+          {/* Category Filter Pills & Instant Booking CTA */}
           <div className="flex flex-wrap items-center gap-[clamp(0.75rem,1.5vw,1.25rem)]">
+            <a
+              href="https://booking.pearlsbeautystudio.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary flex items-center gap-2 px-4 py-2 text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] font-medium rounded-[var(--radius-button)]"
+            >
+              <Calendar className="h-4 w-4" />
+              Book Instantly
+            </a>
             <div className="inline-flex rounded-[var(--radius-button)] border border-border bg-card p-1">
               <button
                 type="button"
