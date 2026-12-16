@@ -47,7 +47,7 @@ const ContactFormPortrait = ({
   successText = "Thank you. We will reply within one working day.",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  imageSrc = "https://img.b2bpic.net/free-photo/home-interior-design-composition_23-2148986633.jpg",
+  imageSrc,
   imageAlt,
   name,
   role,
@@ -66,7 +66,7 @@ const ContactFormPortrait = ({
         maskRepeat: "no-repeat",
       }}
     >
-      <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-2 lg:items-stretch">
+      <div className={cn("mx-auto grid w-[var(--container)] gap-[clamp(2.5rem,5vw,5rem)]", imageSrc ? "grid-cols-1 lg:grid-cols-2 lg:items-stretch" : "max-w-2xl grid-cols-1")}>
         <div className="flex min-w-0 flex-col gap-[clamp(1.25rem,2.4vw,2rem)]">
           <JetexTitle heavy={heavyTitle} serif={serifTitle} />
           {description && <p className="max-w-[30rem] text-pretty text-[length:var(--text-body)] leading-[1.5] text-secondary-foreground/70">{description}</p>}
@@ -108,15 +108,17 @@ const ContactFormPortrait = ({
           </form>
           </ColorBlockReveal>
         </div>
-        <div className="relative aspect-[4/5] min-h-0 overflow-hidden [clip-path:polygon(14%_0,100%_0,100%_100%,0_100%,0_11.2%)] lg:aspect-auto lg:min-h-[32rem]">
-          <ColorBlockReveal src={imageSrc} alt={imageAlt ?? name ?? ""} direction="right" colorClassName="bg-current" className="absolute inset-0" />
-          {(name || role) && (
-            <div className="absolute bottom-0 right-0 flex max-w-[85%] flex-col items-end gap-0.5 rounded-tl-[var(--radius-image)] bg-deep text-deep-foreground px-[clamp(0.75rem,1.4vw,1.125rem)] py-[clamp(0.5rem,1vw,0.75rem)] text-right">
-              {name && <p className="text-[length:var(--text-small)] font-extrabold uppercase leading-[1.1] [font-stretch:80%] [overflow-wrap:anywhere]">{name}</p>}
-              {role && <p className="text-[length:var(--text-label)] uppercase leading-[1.2] tracking-[var(--label-tracking)] text-deep-foreground/60 [overflow-wrap:anywhere]">{role}</p>}
-            </div>
-          )}
-        </div>
+        {imageSrc && (
+          <div className="relative aspect-[4/5] min-h-0 overflow-hidden [clip-path:polygon(14%_0,100%_0,100%_100%,0_100%,0_11.2%)] lg:aspect-auto lg:min-h-[32rem]">
+            <ColorBlockReveal src={imageSrc} alt={imageAlt ?? name ?? ""} direction="right" colorClassName="bg-current" className="absolute inset-0" />
+            {(name || role) && (
+              <div className="absolute bottom-0 right-0 flex max-w-[85%] flex-col items-end gap-0.5 rounded-tl-[var(--radius-image)] bg-deep text-deep-foreground px-[clamp(0.75rem,1.4vw,1.125rem)] py-[clamp(0.5rem,1vw,0.75rem)] text-right">
+                {name && <p className="text-[length:var(--text-small)] font-extrabold uppercase leading-[1.1] [font-stretch:80%] [overflow-wrap:anywhere]">{name}</p>}
+                {role && <p className="text-[length:var(--text-label)] uppercase leading-[1.2] tracking-[var(--label-tracking)] text-deep-foreground/60 [overflow-wrap:anywhere]">{role}</p>}
+              </div>
+            )}
+          </div>
+        )}
       </div>
     </section>
   );
