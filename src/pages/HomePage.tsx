@@ -11,30 +11,25 @@ import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
 export default function HomePage() {
   return (
     <>
-      <ContourLinesBackground
-        className="text-foreground/8"
-      />
+      <ContourLinesBackground className="text-foreground/8" />
 
-      <LoaderMonogramDraw
-        label="Pearls Beauty Studio"
-        onComplete={() => {}}
-      />
+      <LoaderMonogramDraw label="Pearls Beauty Studio" onComplete={() => {}} />
 
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="Artisanal Lash & Beauty Studio"
+          eyebrow="Artisanal Eyelash Styling & Academy"
           title="Pearls Beauty Studio"
-          serifTitle="Exquisite Lashes & Training"
+          serifTitle="Exquisite Lashes & Masterclasses"
           secondaryButton={{
-            text: "View Services",
-            href: "#services"
+            text: "Explore Menu & Courses",
+            href: "#services",
           }}
           imageSrc="https://img.b2bpic.net/free-photo/lovely-woman-with-shimmer-eye-shadow_23-2148398542.jpg"
-          imageAlt="empty lash studio treatment room"
+          imageAlt="Lash artist applying weightless eyelash extensions at Pearls Studio"
           marquee={[
-            "For others, lashes are a routine",
-            "For us, eyelash styling is art"
+            "For others, lash extension is a routine — for us, eyelash styling is fine art",
+            "Certified professional lash extension courses and masterclasses",
           ]}
         />
       </div>
@@ -43,114 +38,92 @@ export default function HomePage() {
         <AboutTwoVoiceStatement
           monogram="PB"
           label="Our Philosophy"
-          text="We craft bespoke lash artistry that highlights your natural beauty with precision."
-          serifWords={[
-            "bespoke",
-            "artistry"
-          ]}
+          text="At Pearls Beauty Studio, we blend meticulous isolation techniques with bespoke styling to deliver weightless lash sets and empower aspiring lash artists through elite training."
+          serifWords={["meticulous", "bespoke", "weightless"]}
         />
       </div>
 
       <div id="services" data-webild-section="ServicesSplitCoverSlide" data-webild-section-id="ServicesSplitCoverSlide-1" data-section="services" data-scene>
         <ServicesSplitCoverSlide
-          items={[
-            {
-              serif: "Our",
-              title: "STYLES",
-              description: "Lash artist Hannah Okafor crafts sets from $130 to $140 with $30 removal.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-bride-getting-ready_23-2149860787.jpg",
-              imageAlt: "Front view bride getting ready",
-              href: "#pricing-silver-tiers",
-              linkText: "View Menu"
-            },
-            {
-              serif: "Lash",
-              title: "TRAINING",
-              description: "Instructor Imogen Sullivan teaches professional lash extension courses.",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-getting-her-eyebrows-done-by-clinician_23-2148845988.jpg",
-              imageAlt: "Side view of woman getting her eyebrows done by clinician",
-              href: "#contact-form-portrait",
-              linkText: "Learn More"
-            }
-          ]}
-          coverImageSrc="https://img.b2bpic.net/free-photo/woman-wearing-eye-patches-high-angle_23-2149627122.jpg"
-          coverImageAlt="Woman wearing eye patches high angle"
-          caption="Pearls Studio, 2026"
-          linkText="Explore"
+          heavyTitle="SERVICES &"
+          serifTitle="Courses"
+          caption="Scroll left and right to explore our full menu of custom lash sets and professional training masterclasses. Select any item to add to your cart or check out immediately."
         />
       </div>
 
       <div id="pricing-silver-tiers" data-webild-section="PricingSilverTiers" data-webild-section-id="PricingSilverTiers-1" data-section="pricing-silver-tiers">
         <PricingSilverTiers
-          heavyTitle="Lash"
-          serifTitle="Pricing & Sets"
+          heavyTitle="Lash Menu &"
+          serifTitle="Course Pricing"
+          description="Transparent studio pricing for individual lash services and comprehensive academy certification programs."
           items={[
             {
               name: "No Hybrid Set",
               price: "$130",
-              period: "per full set",
-              description: "Clean customized lash styling with zero hybrid gaps.",
+              period: "per full set · 2 Hours",
+              description: "Clean customized lash styling with zero hybrid gaps and refined individual isolation.",
               features: [
-                "Custom mapping consultation",
-                "Individual lash isolation",
+                "Custom eye mapping consultation",
+                "Zero hybrid gap precision",
                 "Premium lightweight fibers",
-                "Aftercare guidance"
+                "Nourishing lash sealant treatment",
               ],
               cta: {
-                text: "Call to book",
-                href: "#contact-form-portrait"
-              }
+                text: "Select Service",
+                href: "#services",
+              },
             },
             {
-              name: "Volume Set",
+              name: "Signature Volume Set",
               price: "$135",
-              period: "per full set",
-              description: "Full, glamorous volume fans for high-impact beauty.",
+              period: "per full set · 2.5 Hours",
+              description: "Full, glamorous volume fans crafted for soft texture and long retention.",
               features: [
-                "Handmade volume fans",
-                "Lightweight soft texture",
+                "Handmade soft volume fans",
                 "Tailored lengths and curls",
-                "Long-lasting retention"
+                "Rich texture and volume",
+                "Extended 4-week retention formula",
               ],
               featured: true,
               badge: "Most chosen",
               cta: {
-                text: "Call to book",
-                href: "#contact-form-portrait"
-              }
+                text: "Select Service",
+                href: "#services",
+              },
             },
             {
               name: "Megavolume Set",
               price: "$140",
-              period: "per full set",
-              description: "Maximum density lash set for ultimate fullness.",
+              period: "per full set · 2.5 Hours",
+              description: "Maximum density lash set engineered for ultimate volume and dark lash line drama.",
               features: [
-                "Ultra-fine light lash fans",
-                "Maximum lash density",
-                "Customized style design",
-                "Retention seal application"
+                "Ultra-fine lightweight micro-fans",
+                "Maximum density dark lash line",
+                "Bespoke style design",
+                "Retention protective seal",
               ],
               cta: {
-                text: "Call to book",
-                href: "#contact-form-portrait"
-              }
+                text: "Select Service",
+                href: "#services",
+              },
             },
             {
-              name: "Lash Removal",
-              price: "$30",
-              period: "per session",
-              description: "Gentle and safe removal protecting natural lashes.",
+              name: "Lash Certification Course",
+              price: "$499",
+              period: "2-Day Intensive Academy Program",
+              description: "Comprehensive certification course with instructor Imogen Sullivan. Starter kit included.",
               features: [
-                "Safe adhesive dissolver",
-                "Zero natural lash damage",
-                "Deep lash cleansing",
-                "Nourishing lash treatment"
+                "Professional starter kit included",
+                "Live model practical training",
+                "Sanitation & safety protocols",
+                "Official Studio Certification",
               ],
+              badge: "Academy Certification",
               cta: {
-                text: "Call to book",
-                href: "#contact-form-portrait"
-              }
-            }
+                text: "Checkout Course",
+                href: "#services",
+              },
+            },
           ]}
         />
       </div>
@@ -158,122 +131,116 @@ export default function HomePage() {
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
           monogram="Pearls Beauty Studio"
-          heavyTitle="Client"
+          heavyTitle="Client & Alumni"
           serifTitle="Love & Reviews"
           items={[
             {
-              quote: "The Volume lashes were weightless and gorgeous. Calling to book was quick and effortless.",
+              quote: "The Signature Volume lashes were completely weightless and gorgeous. Adding to the cart and locking in my appointment was seamless!",
               name: "Kevin Carter",
               role: "Volume Lash Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/thai-asian-model-studio-with-silver-rain-disco-background-party-makeup-head-shoulders_633478-1557.jpg"
+              imageSrc: "https://img.b2bpic.net/free-photo/thai-asian-model-studio-with-silver-rain-disco-background-party-makeup-head-shoulders_633478-1557.jpg",
             },
             {
-              quote: "I took the lash training course here and learned practical technique. Highly recommended!",
+              quote: "I enrolled in the 2-Day Lash Certification Course and gained practical confidence. The kit included everything I needed to start!",
               name: "Imogen Sullivan",
               role: "Academy Graduate",
-              imageSrc: "https://img.b2bpic.net/free-photo/adorable-young-lady-feeling-satisfied-happy_1163-3812.jpg"
+              imageSrc: "https://img.b2bpic.net/free-photo/adorable-young-lady-feeling-satisfied-happy_1163-3812.jpg",
             },
             {
-              quote: "My Megavolume lashes look phenomenal. The calm studio atmosphere makes every visit relaxing.",
+              quote: "My Megavolume set looks incredible even after 3 weeks. The attention to natural lash health sets Pearls Studio apart.",
               name: "Connor Barnes",
-              role: "Regular Lash Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/mixed-race-women-have-truthful-friendship-pose-making-selfie-modern-cafe-multiethnic-young-females-use-cell-phone-make-photo_273609-2691.jpg"
+              role: "Megavolume Client",
+              imageSrc: "https://img.b2bpic.net/free-photo/mixed-race-women-have-truthful-friendship-pose-making-selfie-modern-cafe-multiethnic-young-females-use-cell-phone-make-photo_273609-2691.jpg",
             },
             {
-              quote: "Gentle lash removal with zero damage to my natural lashes. Professional and caring service.",
+              quote: "Safe, gentle lash removal with zero natural lash damage. Restored my lashes to full strength.",
               name: "Olivia Walsh",
               role: "Lash Removal Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-woman-holding-cup_23-2149005452.jpg"
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-woman-holding-cup_23-2149005452.jpg",
             },
             {
-              quote: "The No Hybrid set looks incredibly clean and natural. I get compliments everywhere I go!",
+              quote: "The No Hybrid set looks super clean and natural. I get compliments daily on how flawless they look!",
               name: "Callum Murphy",
               role: "Lash Styling Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/brunette-woman-standing-smiling_23-2147750871.jpg"
+              imageSrc: "https://img.b2bpic.net/free-photo/brunette-woman-standing-smiling_23-2147750871.jpg",
             },
             {
-              quote: "Detailed course modules and practical guidance gave me full confidence to start my career.",
+              quote: "The Advanced Volume Masterclass gave me rapid fanning techniques that cut my set time by 30 minutes.",
               name: "Hannah Okafor",
-              role: "Course Alumni",
-              imageSrc: "https://img.b2bpic.net/free-photo/coronavirus-vaccination-campaign-concept-happy-healthy-girl-showing-shoulder-with-patch-after-getting-vaccine-from-covid-yellow-background_1258-300964.jpg"
+              role: "Masterclass Alumni",
+              imageSrc: "https://img.b2bpic.net/free-photo/coronavirus-vaccination-campaign-concept-happy-healthy-girl-showing-shoulder-with-patch-after-getting-vaccine-from-covid-yellow-background_1258-300964.jpg",
             },
-            {
-              quote: "The studio environment is warm and welcoming. My lashes stay full for weeks after my appointment.",
-              name: "Chloe Dawson",
-              role: "Megavolume Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/crop-shot-shirtless-female_1301-2167.jpg"
-            }
           ]}
         />
       </div>
 
       <div id="faq-two-voice-accordion" data-webild-section="FaqTwoVoiceAccordion" data-webild-section-id="FaqTwoVoiceAccordion-1" data-section="faq-two-voice-accordion">
         <FaqTwoVoiceAccordion
-          titleHeavy="Studio & Lash"
+          titleHeavy="Studio & Academy"
           titleSerif="Answers"
-          description="Find clear answers about our professional eyelash styling, course enrollment, and lash care."
-          linkText="Call Our Studio"
+          description="Find clear answers regarding our lash extension sets, booking cart, course enrollment, and lash care."
+          linkText="Call Studio Direct"
           items={[
             {
-              title: "How long do your lash extensions usually last?",
-              description: "With proper care, our eyelash extensions typically maintain full volume for three to four weeks before needing a refill."
+              title: "How do I add services or courses to my cart and check out?",
+              description: "Simply browse our scrollable card menu in the Services section and click 'Add to Cart' or 'Book / Checkout'. Your cart will keep track of all selected lash sets and training courses, allowing you to proceed directly to checkout.",
             },
             {
-              title: "How do I reserve a place in training?",
-              description: "Please call Pearls Beauty Studio directly by phone to secure your seat in our upcoming professional lash training course."
+              title: "How long do your lash extension sets last?",
+              description: "With our proper aftercare routine and premium retention sealant, our lash sets maintain full volume for 3 to 4 weeks before requiring a fill.",
             },
             {
-              title: "Are your adhesive products safe for sensitive skin?",
-              description: "We use professional-grade, gentle lash adhesives and premium materials suitable for sensitive eyes and skin types."
+              title: "What is included in the Lash Certification Course?",
+              description: "The 2-day course includes a professional lash kit, live model hands-on practical training, sanitation certification, and ongoing mentorship.",
             },
             {
-              title: "How do I schedule an appointment or Removal?",
-              description: "Call our studio directly to book any service, including lash Removal for $30 or full lash set styling."
-            }
+              title: "Can I book a Gentle Lash Removal before getting a new set?",
+              description: "Yes! You can add Gentle Lash Removal ($30) along with your desired lash set to your booking cart to reserve both during the same session.",
+            },
           ]}
         />
       </div>
 
       <div id="contact-form-portrait" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact-form-portrait">
         <ContactFormPortrait
-          heavyTitle="Start Your"
-          serifTitle="Lash Journey"
+          heavyTitle="Reserve Your"
+          serifTitle="Session or Course"
           fields={[
             {
               name: "name",
               label: "Full Name",
               type: "text",
-              required: true
+              required: true,
             },
             {
               name: "email",
               label: "Email Address",
               type: "email",
-              required: true
+              required: true,
             },
             {
               name: "phone",
               label: "Phone Number",
               type: "tel",
-              required: false
+              required: false,
             },
             {
               name: "interest",
-              label: "Service or Course",
+              label: "Selected Services / Courses",
               type: "text",
-              required: false
+              required: false,
             },
             {
               name: "message",
-              label: "Your Message",
+              label: "Special Requests or Date Preferences",
               type: "textarea",
-              required: true
-            }
+              required: true,
+            },
           ]}
-          submitText="Send Message"
-          successText="Thank you. We will get back to you shortly."
-          sendingText="Sending message..."
-          errorText="Unable to send. Please call us directly."
+          submitText="Send Booking Request"
+          successText="Thank you. Your selection has been received! We will contact you shortly to confirm your booking."
+          sendingText="Processing booking request..."
+          errorText="Unable to send request online. Please call our studio directly."
         />
       </div>
     </>
