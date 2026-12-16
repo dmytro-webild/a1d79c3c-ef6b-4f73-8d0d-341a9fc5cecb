@@ -100,7 +100,7 @@ export function BookingCartDrawer() {
                         className="btn-primary w-full text-center"
                       >
                         <PhoneCall className="h-4 w-4" />
-                        Call Studio Now (+1 415-892-3410)
+                        Call Studio Now (+1 703-801-1658)
                       </a>
                       <button
                         type="button"
