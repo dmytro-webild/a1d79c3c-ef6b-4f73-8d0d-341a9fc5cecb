@@ -31,7 +31,7 @@ export default function Layout() {
                 href: "tel:+14158923410"
               },
               {
-                label: "450 Sutter St, Suite 800, San Francisco, CA",
+                label: "Alexandria VA 22304 ",
                 href: "#services"
               }
             ]}
