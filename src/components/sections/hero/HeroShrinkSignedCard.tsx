@@ -65,8 +65,8 @@ const HeroShrinkSignedCard = ({
   serifTitle = "Founder and pilot",
   primaryButton = { text: "Business enquiries", href: "#contact" },
   secondaryButton,
-  imageSrc = "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "Portrait of the founder",
+  imageSrc,
+  imageAlt = "Hero image",
   marquee = ["For others, service is a challenge", "For us, it is a promise we keep"],
   signaturePaths = DEFAULT_SIGNATURE,
   introDelay = 0,
@@ -79,6 +79,8 @@ const HeroShrinkSignedCard = ({
   const still = useMotionValue(0);
   const progress = reduce ? still : scrollYProgress;
   const desktop = useMotionValue(1);
+
+  const hasImage = Boolean(imageSrc);
 
   useEffect(() => {
     const mq = window.matchMedia("(min-width: 880px)");
@@ -93,18 +95,20 @@ const HeroShrinkSignedCard = ({
   const crop = useTransform([shrink, desktop], ([s, d]: number[]) => s * (d ? 0 : 26));
   const clip = useMotionTemplate`inset(${crop}% 0% ${crop}% 0%)`;
   const shade = useTransform(progress, (v) => 1 - clamp01(v / 0.4));
-  const contentOpacity = useTransform(progress, (v) => 1 - clamp01(v / 0.18));
-  const contentY = useTransform(progress, (v) => `${clamp01(v / 0.18) * -3}rem`);
-  const contentEvents = useTransform(contentOpacity, (v) => (v < 0.05 ? "none" : "auto"));
+  const contentOpacityTransform = useTransform(progress, (v) => 1 - clamp01(v / 0.18));
+  const contentOpacity = hasImage ? contentOpacityTransform : 1;
+  const contentY = useTransform(progress, (v) => (hasImage ? `${clamp01(v / 0.18) * -3}rem` : "0rem"));
+  const contentEvents = useTransform(contentOpacityTransform, (v) => (!hasImage || v >= 0.05 ? "auto" : "none"));
   const draw = useTransform(progress, (v) => clamp01((v - 0.45) / 0.5));
-  const rowsOpacity = useTransform(progress, (v) => clamp01((v - 0.08) / 0.3));
+  const rowsOpacityTransform = useTransform(progress, (v) => clamp01((v - 0.08) / 0.3));
+  const rowsOpacity = hasImage ? rowsOpacityTransform : 0.35;
   const drift = useTransform(progress, [0, 1], ["0%", "-12%"]);
   const driftBack = useTransform(progress, [0, 1], ["-12%", "0%"]);
 
   const rows = marquee.filter(Boolean).slice(0, 2);
 
   return (
-    <section ref={track} aria-label={ariaLabel} className={cn("relative text-foreground", reduce ? "h-svh" : "h-[170svh]", className)}>
+    <section ref={track} aria-label={ariaLabel} className={cn("relative text-foreground", reduce || !hasImage ? "h-svh" : "h-[170svh]", className)}>
       <div className="sticky top-0 h-svh overflow-hidden">
         <FluidPanel
           followPointer
@@ -116,7 +120,7 @@ const HeroShrinkSignedCard = ({
         {rows.length > 0 && (
           <motion.div
             aria-hidden="true"
-            style={{ opacity: reduce ? 0 : rowsOpacity }}
+            style={{ opacity: reduce ? 0.2 : rowsOpacity }}
             className="absolute inset-x-0 top-1/2 z-1 flex -translate-y-1/2 flex-col gap-[0.12em] text-[length:min(calc(var(--text-display)*1.05),15svh)] lg:text-[length:min(calc(var(--text-display)*1.35),17svh)]"
           >
             <motion.div style={{ x: drift }}>
@@ -128,34 +132,36 @@ const HeroShrinkSignedCard = ({
           </motion.div>
         )}
 
-        <motion.div style={{ scale, clipPath: clip }} className="absolute inset-0 z-10 origin-center overflow-hidden will-change-transform">
-          <MotionMedia
-            src={imageSrc}
-            alt={imageAlt}
-            decoding="async"
-            initial={reduce ? false : { scale: 1.06 }}
-            animate={{ scale: 1 }}
-            transition={{ duration: 1.6, ease: EXPO_OUT, delay: introDelay }}
-            className="absolute inset-0 size-full object-cover object-[50%_30%]"
-          />
-          <motion.div aria-hidden="true" style={{ opacity: shade }} className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
-          {signaturePaths.length > 0 && (
-            <svg aria-hidden="true" viewBox="0 0 400 120" fill="none" className="absolute left-1/2 top-1/2 w-[84%] -translate-x-1/2 -translate-y-1/2 text-white">
-              {signaturePaths.map((d, i) => (
-                <motion.path
-                  key={i}
-                  d={d}
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  vectorEffect="non-scaling-stroke"
-                  style={{ pathLength: draw, opacity: draw }}
-                />
-              ))}
-            </svg>
-          )}
-        </motion.div>
+        {hasImage && imageSrc && (
+          <motion.div style={{ scale, clipPath: clip }} className="absolute inset-0 z-10 origin-center overflow-hidden will-change-transform">
+            <MotionMedia
+              src={imageSrc}
+              alt={imageAlt}
+              decoding="async"
+              initial={reduce ? false : { scale: 1.06 }}
+              animate={{ scale: 1 }}
+              transition={{ duration: 1.6, ease: EXPO_OUT, delay: introDelay }}
+              className="absolute inset-0 size-full object-cover object-[50%_30%]"
+            />
+            <motion.div aria-hidden="true" style={{ opacity: shade }} className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
+            {signaturePaths.length > 0 && (
+              <svg aria-hidden="true" viewBox="0 0 400 120" fill="none" className="absolute left-1/2 top-1/2 w-[84%] -translate-x-1/2 -translate-y-1/2 text-white">
+                {signaturePaths.map((d, i) => (
+                  <motion.path
+                    key={i}
+                    d={d}
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    vectorEffect="non-scaling-stroke"
+                    style={{ pathLength: draw, opacity: draw }}
+                  />
+                ))}
+              </svg>
+            )}
+          </motion.div>
+        )}
 
         <motion.div
           style={{ opacity: contentOpacity, y: contentY, pointerEvents: contentEvents }}
