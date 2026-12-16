@@ -18,8 +18,8 @@ export default function Layout() {
               }
             ]}
             primaryButton={{
-              text: "Book / Checkout",
-              href: "#services"
+              text: "Book Instantly",
+              href: "https://booking.pearlsbeautystudio.com"
             }}
             contact={[
               {
@@ -64,8 +64,8 @@ export default function Layout() {
                 href: "https://www.instagram.com/pearlmaciel2"
               }
             ]}
-            buttonText="Call Studio Now"
-            buttonHref="tel:+14158923410"
+            buttonText="Book Instantly"
+            buttonHref="https://booking.pearlsbeautystudio.com"
             legal={[
               {
                 label: "Privacy Policy",
