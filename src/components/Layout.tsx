@@ -56,8 +56,8 @@ export default function Layout() {
           <FooterTabPanel
             titleHeavy="Pearls Beauty"
             titleSerif="Studio."
-            imageSrc="https://img.b2bpic.net/free-photo/beautiful-young-woman-going-through-microblading-treatment_23-2149238675.jpg?_wi=1"
-            imageAlt="Beautiful young woman going through a microblading treatment"
+            imageSrc="https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797458205912-qe4boi32.png"
+            imageAlt="Lash training session at Pearls Beauty Studio"
             pagesTitle="Navigation"
             pages={[
               {
