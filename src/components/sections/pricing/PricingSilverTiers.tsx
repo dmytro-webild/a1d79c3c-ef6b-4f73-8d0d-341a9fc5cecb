@@ -33,7 +33,7 @@ type PricingSilverTiersProps = {
 
 const defaultItems: Tier[] = [
   { name: "Essential", price: "$1,200", period: "per month", description: "A simple start.", features: ["First feature", "Second feature", "Third feature", "Fourth feature"], cta: { text: "Choose plan", href: "#contact" } },
-  { name: "Volume Set", price: "$135", period: "per full set · 2.5 Hours", description: "Full, glamorous volume fans crafted for soft texture and long retention.", imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png", imageAlt: "Volume Set lash styling", features: ["Handmade soft volume fans", "Tailored lengths and curls", "Rich texture and volume", "Extended retention formula"], featured: true, cta: { text: "Choose plan", href: "#contact" } },
+  { name: "Volume Set", price: "$135", period: "per full set · 2.5 Hours", description: "Full, glamorous volume fans crafted for soft texture and long retention.", imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png?_wi=2", imageAlt: "Volume Set lash styling", features: ["Handmade soft volume fans", "Tailored lengths and curls", "Rich texture and volume", "Extended retention formula"], featured: true, cta: { text: "Choose plan", href: "#contact" } },
   { name: "Private", price: "$4,800", period: "per month", description: "Everything, handled.", features: ["First feature", "Second feature", "Third feature", "Fourth feature"], cta: { text: "Choose plan", href: "#contact" } },
 ];
 
