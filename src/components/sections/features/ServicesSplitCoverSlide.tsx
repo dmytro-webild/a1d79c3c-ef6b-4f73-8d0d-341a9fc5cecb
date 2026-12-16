@@ -73,7 +73,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     price: "$1,200.00",
     priceValue: 499,
     duration: "2-Day Course",
-    description: "Comprehensive hands-on course taught by Imogen Sullivan. Master isolation, fan building, sanitation, and business setup. Full starter kit included.",
+    description: "Comprehensive hands-on course. Master isolation, fan building, sanitation, and business setup. Full starter kit included.",
     features: ["Professional starter kit included", "Live model practical training", "Sanitation & safety protocols", "Official Pearls Studio Certificate"],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797461975668-5zthtuvi.png",
     imageAlt: "Lash certification course hands-on training session",
