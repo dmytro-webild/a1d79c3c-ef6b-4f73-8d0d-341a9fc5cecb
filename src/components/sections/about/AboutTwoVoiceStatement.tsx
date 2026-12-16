@@ -19,7 +19,7 @@ const clean = (word: string) => word.toLowerCase().replace(/[^\p{L}\p{N}]/gu, ""
 const AboutTwoVoiceStatement = ({
   monogram = "PB",
   label = "Our Philosophy",
-  text = "At Pearls Beauty Studio, we believe beauty lies in the finer details. Effortless lashes, timeless elegance, and a touch of luxury",
+  text = "At Pearls Beauty Studio, we believe beauty lies in the finer details. Effortless lashes, timeless elegance, and a touch of luxury.",
   serifWords = ["details", "elegance", "luxury"],
   ariaLabel,
   className,
