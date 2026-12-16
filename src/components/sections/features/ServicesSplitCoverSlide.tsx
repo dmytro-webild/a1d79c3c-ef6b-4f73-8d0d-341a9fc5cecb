@@ -21,8 +21,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2 Hours",
     description: "Clean customized lash styling with zero hybrid gaps. Individual lash isolation for refined, natural weightless volume.",
     features: ["Custom mapping consultation", "Zero hybrid gaps", "Premium lightweight fibers", "Nourishing lash seal"],
-    imageSrc: "https://img.b2bpic.net/free-photo/front-view-bride-getting-ready_23-2149860787.jpg",
-    imageAlt: "Clean customized lash extension set",
+    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-going-through-microblading-treatment_23-2149238675.jpg",
+    imageAlt: "Beautiful young woman going through a microblading treatment",
   },
   {
     id: "volume-set",
@@ -35,8 +35,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2.5 Hours",
     description: "Handmade volume fans engineered for soft texture, rich volume, and extended 4-week lash retention.",
     features: ["Handmade volume fans", "Lightweight soft texture", "Tailored lengths & curls", "Extended retention formula"],
-    imageSrc: "https://img.b2bpic.net/free-photo/lovely-woman-with-shimmer-eye-shadow_23-2148398542.jpg?_wi=1",
-    imageAlt: "Full volume eyelash extension set",
+    imageSrc: "https://img.b2bpic.net/free-photo/portrait-beautiful-sexy-stylish-caucasian-young-woman-model-with-pink-natural-lips_158538-7949.jpg",
+    imageAlt: "portrait of beautiful sexy stylish Caucasian young woman model with pink natural lips",
   },
   {
     id: "megavolume-set",
@@ -48,8 +48,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2.5 Hours",
     description: "Ultra-fine micro fibers crafting maximum lash density and ultimate drama without damaging natural lashes.",
     features: ["Ultra-fine light lash fans", "Maximum lash density", "Customized style design", "Retention protective seal"],
-    imageSrc: "https://img.b2bpic.net/free-photo/bride-with-flower-crown_1157-813.jpg",
-    imageAlt: "Megavolume eyelash extension treatment",
+    imageSrc: "https://img.b2bpic.net/free-photo/woman-before-after-eyelashes-extensions_23-2150039807.jpg",
+    imageAlt: "Woman before and after eyelashes extensions",
   },
   {
     id: "lash-removal",
@@ -61,8 +61,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "45 Mins",
     description: "Gentle adhesive dissolver process protecting natural lashes, followed by a nourishing restorative lash conditioning treatment.",
     features: ["Safe dissolver formula", "Zero natural lash damage", "Deep lash cleansing", "Restorative lash treatment"],
-    imageSrc: "https://img.b2bpic.net/free-photo/woman-enjoying-her-beauty-routine-with-golden-eye-patches_23-2150166404.jpg",
-    imageAlt: "Gentle lash removal treatment",
+    imageSrc: "https://img.b2bpic.net/free-photo/woman-with-beauty-eye-patches_23-2148752539.jpg",
+    imageAlt: "Woman with beauty under-eye patches",
   },
   {
     id: "lash-certification-course",
@@ -75,8 +75,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2-Day Course",
     description: "Comprehensive hands-on course taught by Imogen Sullivan. Master isolation, fan building, sanitation, and business setup. Full starter kit included.",
     features: ["Professional starter kit included", "Live model practical training", "Sanitation & safety protocols", "Official Pearls Studio Certificate"],
-    imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-getting-her-eyebrows-done-by-clinician_23-2148845988.jpg",
-    imageAlt: "Professional lash extension training course",
+    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-women-looking-mirror_23-2148398698.jpg",
+    imageAlt: "Beautiful women looking in the mirror",
   },
   {
     id: "volume-masterclass",
@@ -88,8 +88,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "1-Day Intensive",
     description: "Master rapid fan creation, retention secrets, layer mapping, and client retention strategies to elevate your lash career.",
     features: ["Speed fanning techniques", "Custom layering secrets", "Retention optimization", "Ongoing alumni mentoring"],
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-young-woman-going-through-microblading-treatment_23-2149238659.jpg",
-    imageAlt: "Advanced volume lash masterclass",
+    imageSrc: "https://img.b2bpic.net/free-photo/side-view-hands-holding-eyelashes_23-2149628062.jpg",
+    imageAlt: "Side view hands holding eyelashes",
   },
 ];
 
