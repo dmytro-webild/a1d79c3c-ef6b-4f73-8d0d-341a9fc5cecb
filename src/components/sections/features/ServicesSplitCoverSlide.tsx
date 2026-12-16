@@ -13,7 +13,7 @@ export type ServiceCourseCard = SpatialCardItem;
 const ALL_ITEMS: ServiceCourseCard[] = [
   {
     id: "hybrid-set",
-    title: "Hybrid Set",
+    title: "NO Hybrid ",
     serif: "Textured & Natural",
     category: "service",
     price: "$130",
