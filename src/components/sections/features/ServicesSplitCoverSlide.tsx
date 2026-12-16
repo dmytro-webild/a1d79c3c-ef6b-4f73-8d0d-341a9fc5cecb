@@ -75,8 +75,8 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     duration: "2-Day Course",
     description: "Comprehensive hands-on course taught by Imogen Sullivan. Master isolation, fan building, sanitation, and business setup. Full starter kit included.",
     features: ["Professional starter kit included", "Live model practical training", "Sanitation & safety protocols", "Official Pearls Studio Certificate"],
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-women-looking-mirror_23-2148398698.jpg",
-    imageAlt: "Beautiful women looking in the mirror",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797461975668-5zthtuvi.png",
+    imageAlt: "Lash certification course hands-on training session",
   },
   {
     id: "volume-masterclass",
