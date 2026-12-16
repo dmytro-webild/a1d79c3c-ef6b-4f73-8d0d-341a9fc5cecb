@@ -26,7 +26,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
   },
   {
     id: "volume-set",
-    title: "Volume refill",
+    title: "Volume ",
     serif: "Full & Glamorous",
     category: "service",
     badge: "Most Chosen",
