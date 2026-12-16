@@ -25,8 +25,6 @@ export default function HomePage() {
             text: "Explore Menu & Courses",
             href: "#services",
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/lovely-woman-with-shimmer-eye-shadow_23-2148398542.jpg?_wi=2"
-          imageAlt="Lash artist applying weightless eyelash extensions at Pearls Studio"
           marquee={[
             "For others, lash extension is a routine — for us, eyelash styling is fine art",
             "Certified professional lash extension courses and masterclasses",
