@@ -62,18 +62,6 @@ export default function Layout() {
               {
                 label: "Instagram",
                 href: "#"
-              },
-              {
-                label: "",
-                href: "#"
-              },
-              {
-                label: "",
-                href: "#"
-              },
-              {
-                label: "",
-                href: "#"
               }
             ]}
             buttonText="Call Studio Now"

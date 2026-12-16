@@ -49,21 +49,27 @@ const FooterTabPanel = ({
   const reduce = useReducedMotion();
   const kit = useKitMotion();
 
-  const linkList = (title: string, links: Link[], align: string) =>
-    links.length > 0 && (
-      <nav aria-label={title} className={cn("relative z-10 flex flex-col items-center gap-3 text-center", align)}>
+  const linkList = (title: string, links: Link[], align: string) => {
+    const validLinks = links.filter((link) => link.label && link.label.trim().length > 0);
+    if (validLinks.length === 0 && !title) return null;
+
+    return (
+      <nav aria-label={title} className={cn("relative z-10 flex flex-col items-center justify-center gap-3 text-center my-auto", align)}>
         {title && <p className="text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-muted-foreground">{title}</p>}
-        <ul className="flex flex-col items-center gap-1">
-          {links.map((link, index) => (
-            <li key={index}>
-              <a href={link.href ?? "#"} className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%] transition-opacity duration-[var(--dur-fast)] hover:opacity-60">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+        {validLinks.length > 0 && (
+          <ul className="flex flex-col items-center gap-1">
+            {validLinks.map((link, index) => (
+              <li key={index}>
+                <a href={link.href ?? "#"} className="block text-[length:var(--text-h3)] font-[number:var(--heading-weight)] uppercase leading-[1.05] [font-stretch:78%] transition-opacity duration-[var(--dur-fast)] hover:opacity-60">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
       </nav>
     );
+  };
 
   return (
     <footer aria-label={ariaLabel ?? "Footer"} className={cn("relative bg-secondary px-[0.8125rem] pb-[0.8125rem] pt-[clamp(1rem,3vw,2.5rem)] text-secondary-foreground", className)}>
@@ -86,8 +92,8 @@ const FooterTabPanel = ({
               </svg>
             </div>
 
-            <div className="relative mt-[clamp(1.5rem,4vw,2.5rem)] grid w-full grid-cols-2 items-end gap-x-[var(--gap)] gap-y-[clamp(2rem,5vw,3rem)] lg:grid-cols-[1fr_minmax(0,26rem)_1fr]">
-              {linkList(pagesTitle, pages, "lg:mb-[clamp(6rem,12vw,10rem)]")}
+            <div className="relative mt-[clamp(1.5rem,4vw,2.5rem)] grid w-full grid-cols-2 items-center gap-x-[var(--gap)] gap-y-[clamp(2rem,5vw,3rem)] lg:grid-cols-[1fr_minmax(0,26rem)_1fr]">
+              {linkList(pagesTitle, pages, "lg:col-start-1 lg:row-start-1 my-auto")}
               {imageSrc && (
                 <ColorBlockReveal
                   src={imageSrc}
@@ -98,7 +104,7 @@ const FooterTabPanel = ({
                   className="z-10 col-span-2 row-start-2 mx-auto aspect-[4/5] w-[min(100%,18rem)] [mask-image:radial-gradient(75%_85%_at_50%_45%,black_55%,transparent_100%)] lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:w-full"
                 />
               )}
-              {linkList(socialsTitle, socials, "lg:col-start-3 lg:row-start-1 lg:mb-[clamp(6rem,12vw,10rem)]")}
+              {linkList(socialsTitle, socials, "lg:col-start-3 lg:row-start-1 my-auto")}
             </div>
           </div>
 
