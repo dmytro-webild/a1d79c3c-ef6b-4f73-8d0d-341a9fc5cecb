@@ -53,7 +53,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
   },
   {
     id: "lash-removal",
-    title: "Gentle Lash Removal",
+    title: "Lash Removal",
     serif: "Safe Care",
     category: "service",
     price: "$30",
