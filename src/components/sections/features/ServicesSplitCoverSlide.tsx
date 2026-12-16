@@ -26,11 +26,11 @@ const ALL_ITEMS: ServiceCourseCard[] = [
   },
   {
     id: "volume-set",
-    title: "Volume ",
+    title: "Volume set ",
     serif: "Full & Glamorous",
     category: "service",
     badge: "Most Chosen",
-    price: "$90",
+    price: "$130",
     priceValue: 135,
     duration: "1.5 Hours",
     description: "Handmade volume fans engineered for soft texture, rich volume, and extended 4-week lash retention.",
