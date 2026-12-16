@@ -104,8 +104,8 @@ export default function HomePage() {
               price: "$140",
               period: "per full set · 2.5 Hours",
               description: "Maximum density lash set engineered for ultimate volume and dark lash line drama.",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-before-after-eyelashes-extensions_23-2150039807.jpg",
-              imageAlt: "Megavolume lash set styling",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-wearing-eye-patches_23-2149628051.jpg",
+              imageAlt: "Side view woman wearing eye patches",
               features: [
                 "Ultra-fine lightweight micro-fans",
                 "Maximum density dark lash line",
@@ -122,8 +122,8 @@ export default function HomePage() {
               price: "$499",
               period: "2-Day Intensive Academy Program",
               description: "Comprehensive certification course with instructor Imogen Sullivan. Starter kit included.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-women-looking-mirror_23-2148398698.jpg",
-              imageAlt: "Lash certification student",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-friends-using-mascara_23-2148655948.jpg",
+              imageAlt: "Front view of female friends using mascara",
               features: [
                 "Professional starter kit included",
                 "Live model practical training",
