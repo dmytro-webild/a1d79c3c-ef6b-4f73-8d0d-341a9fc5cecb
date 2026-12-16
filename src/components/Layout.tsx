@@ -72,7 +72,7 @@ export default function Layout() {
                 href: "#"
               },
               {
-                label: "Pinterest",
+                label: "",
                 href: "#"
               }
             ]}
