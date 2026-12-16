@@ -18,9 +18,16 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797442277344-cd00p7sn.png"
+          imageAlt="Pearls Beauty Studio lash treatment session"
+          signaturePaths={[]}
           eyebrow="Artisanal Eyelash Styling & Academy"
           title="Pearls Beauty Studio"
           serifTitle="Exquisite Lashes & Masterclasses"
+          primaryButton={{
+            text: "Book Session",
+            href: "#contact",
+          }}
           secondaryButton={{
             text: "Explore Menu & Courses",
             href: "#services",
