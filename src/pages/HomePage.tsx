@@ -62,13 +62,13 @@ export default function HomePage() {
           description="Transparent studio pricing for individual lash services and comprehensive academy certification programs."
           items={[
             {
-              name: "No Hybrid Set",
+              name: "Hybrid Set",
               price: "$130",
               period: "per full set · 2 Hours",
-              description: "Clean customized lash styling with zero hybrid gaps and refined individual isolation.",
+              description: "Clean customized lash styling combining classic and volume extensions for effortless textured fullness.",
               features: [
                 "Custom eye mapping consultation",
-                "Zero hybrid gap precision",
+                "Seamless hybrid fan blending",
                 "Premium lightweight fibers",
                 "Nourishing lash sealant treatment",
               ],
