@@ -38,14 +38,14 @@ export type SpatialCardSliderProps = {
   addedId?: string | null;
 };
 
-const EASE = CustomEase.create("spatial-card-slider", "M0,0 C0.25,0.1 0,1 1,1");
+const EASE = CustomEase.create("spatial-card-slider", "M0,0 C0.16,1 0.3,1 1,1");
 const MIN_CARDS = 7;
 
 const wrap = (value: number, size: number) => ((value % size) + size) % size;
 
 export default function SpatialCardSlider({
   items,
-  curve = 30,
+  curve = 24,
   autoplay = 0,
   prevLabel = "Prev",
   nextLabel = "Next",
@@ -60,6 +60,7 @@ export default function SpatialCardSlider({
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
   const goRef = useRef<(delta: number) => void>(() => {});
   const goToRef = useRef<(index: number) => void>(() => {});
+  const dragStateRef = useRef({ moved: false });
   const [active, setActive] = useState(0);
 
   const total = items.length;
@@ -78,13 +79,15 @@ export default function SpatialCardSlider({
     let step = 0;
     let shown = -1;
     let visible = false;
-    const drag = { on: false, x: 0, start: 0, lx: 0, lt: 0, v: 0 };
+    const drag = { on: false, x: 0, start: 0, lx: 0, lt: 0, v: 0, totalDist: 0 };
 
     const measure = () => {
       if (!els[0]) return;
       width = els[0].offsetWidth;
-      const gap = width * 0.08;
-      step = ((window.matchMedia("(max-width: 767px)").matches ? curve * 1.4 : curve) * Math.PI) / 180;
+      const gap = width * 0.12;
+      const isMobile = window.matchMedia("(max-width: 767px)").matches;
+      const effectiveCurve = isMobile ? curve * 1.35 : curve;
+      step = (effectiveCurve * Math.PI) / 180;
       radius = (width + gap) / (2 * Math.sin(step / 2));
     };
 
@@ -92,13 +95,31 @@ export default function SpatialCardSlider({
       els.forEach((el, i) => {
         let offset = wrap(i - state.pos, count);
         if (offset > count / 2) offset -= count;
+        const absOffset = Math.abs(offset);
         const angle = offset * step;
-        const fade = Math.min(Math.max(3 - Math.abs(offset), 0), 1);
-        el.style.transform = `translate3d(${(Math.sin(angle) * radius).toFixed(2)}px, 0, ${((1 - Math.cos(angle)) * radius).toFixed(2)}px) rotateY(${((-angle * 180) / Math.PI).toFixed(3)}deg)`;
-        el.style.opacity = fade.toFixed(3);
-        el.style.visibility = fade > 0 ? "visible" : "hidden";
-        el.style.zIndex = String(100 - Math.round(Math.abs(offset) * 10));
+
+        // Opacity and spatial scaling curve for clear preview of next/prev cards
+        let opacity = 0;
+        if (absOffset <= 0.35) {
+          opacity = 1;
+        } else if (absOffset <= 1.5) {
+          // Preview card has ~0.72 opacity for high visibility
+          opacity = 1 - (absOffset - 0.35) * 0.45;
+        } else if (absOffset <= 2.5) {
+          opacity = 0.48 - (absOffset - 1.5) * 0.45;
+        } else {
+          opacity = 0;
+        }
+        opacity = Math.max(0, Math.min(1, opacity));
+
+        const scale = Math.max(0.85, 1 - absOffset * 0.07);
+
+        el.style.transform = `translate3d(${(Math.sin(angle) * radius).toFixed(2)}px, 0, ${((1 - Math.cos(angle)) * radius).toFixed(2)}px) rotateY(${((-angle * 180) / Math.PI).toFixed(3)}deg) scale(${scale.toFixed(3)})`;
+        el.style.opacity = opacity.toFixed(3);
+        el.style.visibility = opacity > 0.01 ? "visible" : "hidden";
+        el.style.zIndex = String(100 - Math.round(absOffset * 10));
       });
+
       if (total > 0) {
         const now = wrap(Math.round(state.pos), total);
         if (now !== shown) {
@@ -115,19 +136,18 @@ export default function SpatialCardSlider({
       gsap.to(state, { pos: next, duration: reduce ? 0 : duration, ease: EASE, onUpdate: render });
     };
 
-    goRef.current = (delta) => tweenTo((drag.on ? Math.round(state.pos) : target) + delta, 1);
+    goRef.current = (delta) => tweenTo((drag.on ? Math.round(state.pos) : target) + delta, 0.75);
     goToRef.current = (index) => {
       if (total === 0) return;
       const base = drag.on ? Math.round(state.pos) : target;
       let delta = wrap(index - base, total);
       if (delta > total / 2) delta -= total;
-      tweenTo(base + delta, 1);
+      tweenTo(base + delta, 0.75);
     };
 
     const onDown = (event: PointerEvent) => {
       if (event.button !== 0) return;
-      // If clicking inside a button, don't initiate drag
-      if ((event.target as HTMLElement).closest("button")) return;
+      if ((event.target as HTMLElement).closest("button, a")) return;
 
       gsap.killTweensOf(state);
       stage.setPointerCapture(event.pointerId);
@@ -136,26 +156,44 @@ export default function SpatialCardSlider({
       drag.start = state.pos;
       drag.lt = performance.now();
       drag.v = 0;
+      drag.totalDist = 0;
+      dragStateRef.current.moved = false;
       stage.dataset.dragging = "true";
     };
 
     const onMove = (event: PointerEvent) => {
       if (!drag.on) return;
+      const dx = event.clientX - drag.lx;
+      drag.totalDist += Math.abs(dx);
+      if (drag.totalDist > 6) {
+        dragStateRef.current.moved = true;
+      }
+
       const now = performance.now();
       const dt = Math.max(now - drag.lt, 1);
-      drag.v = drag.v * 0.6 + ((event.clientX - drag.lx) / dt) * 0.4;
+      drag.v = drag.v * 0.65 + (dx / dt) * 0.35;
       drag.lx = event.clientX;
       drag.lt = now;
-      state.pos = drag.start - (event.clientX - drag.x) / (width * 1.08);
+
+      const isMobile = window.innerWidth < 768;
+      const dragFactor = isMobile ? 0.95 : 1.1;
+      state.pos = drag.start - (event.clientX - drag.x) / (width * dragFactor);
       render();
     };
 
-    const onUp = () => {
+    const onUp = (event: PointerEvent) => {
       if (!drag.on) return;
       drag.on = false;
       stage.dataset.dragging = "false";
-      const fling = performance.now() - drag.lt < 100 ? (-drag.v * 260) / (width * 1.08) : 0;
-      tweenTo(Math.round(state.pos + Math.max(Math.min(fling, 3), -3)), 0.9);
+      try {
+        if (stage.hasPointerCapture(event.pointerId)) {
+          stage.releasePointerCapture(event.pointerId);
+        }
+      } catch {}
+
+      const fling = performance.now() - drag.lt < 120 ? (-drag.v * 220) / (width * 1.05) : 0;
+      const targetPos = state.pos + Math.max(Math.min(fling, 2.5), -2.5);
+      tweenTo(Math.round(targetPos), 0.75);
     };
 
     const observer = new IntersectionObserver(([entry]) => {
@@ -208,10 +246,11 @@ export default function SpatialCardSlider({
           ref={stageRef}
           data-demo-stage
           data-dragging="false"
-          className="grid w-full cursor-grab touch-pan-y select-none place-items-center [perspective:120em] data-[dragging=true]:cursor-grabbing"
+          className="grid w-full cursor-grab touch-pan-y select-none place-items-center [perspective:100em] sm:[perspective:120em] data-[dragging=true]:cursor-grabbing py-2"
         >
           {cards.map((item, i) => {
-            const isCurrentActive = i % total === active;
+            const itemIndex = i % total;
+            const isCurrentActive = itemIndex === active;
             return (
               <div
                 key={i}
@@ -219,9 +258,18 @@ export default function SpatialCardSlider({
                   cardRefs.current[i] = el;
                 }}
                 aria-hidden={!isCurrentActive}
+                onClick={(e) => {
+                  if (dragStateRef.current.moved) return;
+                  if ((e.target as HTMLElement).closest("button, a")) return;
+                  if (!isCurrentActive) {
+                    goToRef.current(itemIndex);
+                  }
+                }}
                 className={cn(
-                  "flex w-[18em] sm:w-[22em] md:w-[25em] flex-col overflow-hidden rounded-[var(--radius-card)] border border-border/70 bg-card p-4 text-card-foreground shadow-xl transition-shadow duration-300 will-change-transform [grid-area:1/1]",
-                  isCurrentActive ? "ring-2 ring-primary/40 shadow-2xl" : "opacity-90"
+                  "flex w-[18.5em] sm:w-[22em] md:w-[24.5em] flex-col overflow-hidden rounded-[var(--radius-card)] border bg-card p-4 text-card-foreground transition-shadow duration-300 will-change-transform [grid-area:1/1]",
+                  isCurrentActive
+                    ? "border-primary/50 ring-1 ring-primary/30 shadow-2xl"
+                    : "border-border/60 shadow-lg hover:border-primary/40 cursor-pointer"
                 )}
               >
                 {/* Media Image */}
@@ -321,29 +369,30 @@ export default function SpatialCardSlider({
           })}
         </div>
 
-        {/* Carousel Navigation: Prev and Next buttons below with dot indicators */}
-        <div className="flex items-center gap-[1.25rem] z-10 pt-2">
+        {/* Carousel Navigation: Circular Arrow Buttons & Pagination Dots */}
+        <div className="flex items-center justify-center gap-5 z-10 pt-2">
           <button
             type="button"
             onClick={() => goRef.current(-1)}
-            aria-label="Previous service card"
-            className="btn-secondary inline-flex h-10 cursor-pointer items-center justify-center gap-1 rounded-[var(--radius-button)] border border-border bg-card px-4 text-[length:var(--text-small)] font-medium text-foreground hover:bg-primary hover:text-primary-foreground transition-colors shadow-sm"
+            aria-label={`${prevLabel} service card`}
+            className="group flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-border/80 bg-card/90 backdrop-blur-sm text-foreground shadow-sm transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:border-primary hover:scale-105 active:scale-95"
           >
-            <ChevronLeft className="h-4 w-4" />
-            <span>{prevLabel}</span>
+            <ChevronLeft className="h-5 w-5 transition-transform duration-200 group-hover:-translate-x-0.5" />
           </button>
 
-          <div className="flex items-center gap-[0.375rem]">
+          <div className="flex items-center gap-2 px-3 py-2 rounded-full bg-card/60 backdrop-blur-md border border-border/50 shadow-sm">
             {items.map((item, i) => (
               <button
                 key={i}
                 type="button"
-                aria-label={`Go to ${item.title}`}
+                aria-label={`Go to service slide ${i + 1}: ${item.title}`}
                 aria-current={i === active ? true : undefined}
                 onClick={() => goToRef.current(i)}
                 className={cn(
-                  "size-2.5 cursor-pointer rounded-full transition-all duration-300",
-                  i === active ? "bg-primary w-6" : "bg-foreground/25 hover:bg-foreground/50"
+                  "h-2 cursor-pointer rounded-full transition-all duration-300",
+                  i === active
+                    ? "w-7 bg-primary shadow-sm"
+                    : "w-2 bg-muted-foreground/30 hover:bg-muted-foreground/60"
                 )}
               />
             ))}
@@ -352,11 +401,10 @@ export default function SpatialCardSlider({
           <button
             type="button"
             onClick={() => goRef.current(1)}
-            aria-label="Next service card"
-            className="btn-secondary inline-flex h-10 cursor-pointer items-center justify-center gap-1 rounded-[var(--radius-button)] border border-border bg-card px-4 text-[length:var(--text-small)] font-medium text-foreground hover:bg-primary hover:text-primary-foreground transition-colors shadow-sm"
+            aria-label={`${nextLabel} service card`}
+            className="group flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-border/80 bg-card/90 backdrop-blur-sm text-foreground shadow-sm transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:border-primary hover:scale-105 active:scale-95"
           >
-            <span>{nextLabel}</span>
-            <ChevronRight className="h-4 w-4" />
+            <ChevronRight className="h-5 w-5 transition-transform duration-200 group-hover:translate-x-0.5" />
           </button>
         </div>
       </section>
