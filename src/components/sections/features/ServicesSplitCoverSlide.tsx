@@ -32,7 +32,7 @@ const ALL_ITEMS: ServiceCourseCard[] = [
     badge: "Most Chosen",
     price: "$90",
     priceValue: 135,
-    duration: "2.5 Hours",
+    duration: "1.5 Hours",
     description: "Handmade volume fans engineered for soft texture, rich volume, and extended 4-week lash retention.",
     features: ["Handmade volume fans", "Lightweight soft texture", "Tailored lengths & curls", "Extended retention formula"],
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NYyvU6cVpfDF5goyCXVZeQetTG/uploaded-1797449160615-50uqd8ac.png?_wi=1",
