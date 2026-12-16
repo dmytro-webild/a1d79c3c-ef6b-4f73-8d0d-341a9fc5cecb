@@ -47,7 +47,7 @@ const ContactFormPortrait = ({
   successText = "Thank you. We will reply within one working day.",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  imageSrc = "photo://luxury eyelash studio interior aesthetic",
+  imageSrc = "https://img.b2bpic.net/free-photo/home-interior-design-composition_23-2148986633.jpg",
   imageAlt,
   name,
   role,
