@@ -6,6 +6,7 @@ import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 import CharacterStaggerButton from "@/components/library/osmo/buttons/CharacterStaggerButton";
 import { MotionMedia } from "@/components/kit/Media";
+import FluidPanel from "@/components/kit/FluidPanel";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -105,11 +106,18 @@ const HeroShrinkSignedCard = ({
   return (
     <section ref={track} aria-label={ariaLabel} className={cn("relative text-foreground", reduce ? "h-svh" : "h-[170svh]", className)}>
       <div className="sticky top-0 h-svh overflow-hidden">
+        <FluidPanel
+          followPointer
+          speed={0.8}
+          lift={0.15}
+          className="absolute inset-0 z-0 h-full w-full"
+        />
+
         {rows.length > 0 && (
           <motion.div
             aria-hidden="true"
             style={{ opacity: reduce ? 0 : rowsOpacity }}
-            className="absolute inset-x-0 top-1/2 z-0 flex -translate-y-1/2 flex-col gap-[0.12em] text-[length:min(calc(var(--text-display)*1.05),15svh)] lg:text-[length:min(calc(var(--text-display)*1.35),17svh)]"
+            className="absolute inset-x-0 top-1/2 z-1 flex -translate-y-1/2 flex-col gap-[0.12em] text-[length:min(calc(var(--text-display)*1.05),15svh)] lg:text-[length:min(calc(var(--text-display)*1.35),17svh)]"
           >
             <motion.div style={{ x: drift }}>
               <MarqueeRow text={rows[0]} serif reverse={false} still={reduce} />
