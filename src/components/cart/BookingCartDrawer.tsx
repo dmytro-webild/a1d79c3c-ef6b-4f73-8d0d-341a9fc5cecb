@@ -90,7 +90,7 @@ export function BookingCartDrawer() {
                 {checkoutStep === "confirmation" ? (
                   <div className="p-6 flex-1 flex flex-col items-center justify-center text-center gap-4">
                     <CheckCircle2 className="h-14 w-14 text-accent" />
-                    <h3 className="font-serif text-[length:var(--text-h2)] font-normal">Services & Courses Locked</h3>
+                    <h3 className="font-serif text-[length:var(--text-h2)] font-normal"></h3>
                     <p className="text-[length:var(--text-body)] text-muted-foreground leading-relaxed max-w-xs">
                       Your requested items subtotaling <strong className="text-foreground">${subtotal}</strong> are reserved. Our team will contact you or connect you with direct booking now.
                     </p>
