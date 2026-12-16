@@ -60,7 +60,7 @@ export default function Layout() {
           <FooterTabPanel
             titleHeavy="Pearls Beauty"
             titleSerif="Studio."
-            imageSrc="https://img.b2bpic.net/free-photo/top-view-professional-using-tool_23-2149627112.jpg"
+            imageSrc="photo://lash technician applying eyelash extensions close up"
             imageAlt="Lash technician applying volume eyelash extensions at Pearls Beauty Studio"
             pagesTitle="Navigation"
             pages={[

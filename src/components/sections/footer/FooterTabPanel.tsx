@@ -33,7 +33,7 @@ const SIGNATURE =
 const FooterTabPanel = ({
   titleHeavy = "A legacy",
   titleSerif = "in motion.",
-  imageSrc = "https://images.pexels.com/photos/15881359/pexels-photo-15881359.jpeg?auto=compress&cs=tinysrgb&w=800",
+  imageSrc = "photo://lash technician applying eyelash extensions close up",
   imageAlt = "Portrait of the founder",
   pagesTitle = "Pages",
   pages = [{ label: "Home", href: "#" }, { label: "The journey", href: "#" }, { label: "Press", href: "#" }, { label: "Enquiries", href: "#" }],
